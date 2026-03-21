@@ -45,7 +45,7 @@ export const CountdownDemo = () => {
 
       <div className="space-y-6">
         {/* Countdown Display */}
-        <div className="p-12 bg-gradient-to-br from-purple-100 to-pink-100 dark:from-purple-900/20 dark:to-pink-900/20 rounded-xl text-center">
+        <div className="p-12 bg-linear-to-br from-purple-100 to-pink-100 dark:from-purple-900/20 dark:to-pink-900/20 rounded-xl text-center">
           <div className={`text-8xl font-bold transition-colors ${
             countdown <= 3 && countdown > 0
               ? 'text-red-600 dark:text-red-400 animate-pulse'
