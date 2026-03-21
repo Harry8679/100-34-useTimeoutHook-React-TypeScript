@@ -69,7 +69,7 @@ export const NotificationDemo = () => {
 
         {/* Notification Display */}
         {notification && (
-          <div className="p-4 bg-gradient-to-r from-blue-500 to-purple-600 text-white rounded-lg shadow-lg animate-fade-in">
+          <div className="p-4 bg-linear-to-r from-blue-500 to-purple-600 text-white rounded-lg shadow-lg animate-fade-in">
             <div className="flex items-center justify-between">
               <span className="font-semibold">{notification}</span>
               <button
