@@ -10,6 +10,7 @@ export const CountdownDemo = () => {
     () => {
       if (countdown > 0) {
         setCountdown(countdown - 1);
+        // eslint-disable-next-line react-hooks/immutability
         reset();
       } else {
         setIsRunning(false);
