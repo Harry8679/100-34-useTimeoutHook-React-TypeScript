@@ -10,6 +10,7 @@ export const AutoSaveDemo = () => {
   const { reset } = useTimeout(
     () => {
       if (hasUnsavedChanges) {
+        // eslint-disable-next-line react-hooks/immutability
         handleSave();
       }
     },
