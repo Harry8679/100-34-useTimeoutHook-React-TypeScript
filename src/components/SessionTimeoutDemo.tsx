@@ -63,7 +63,7 @@ export const SessionTimeoutDemo = () => {
         {!isLoggedIn ? (
           <>
             {/* Login Screen */}
-            <div className="p-12 bg-gradient-to-br from-blue-100 to-purple-100 dark:from-blue-900/20 dark:to-purple-900/20 rounded-xl text-center">
+            <div className="p-12 bg-linear-to-br from-blue-100 to-purple-100 dark:from-blue-900/20 dark:to-purple-900/20 rounded-xl text-center">
               <div className="text-6xl mb-4">🔒</div>
               <h4 className="text-2xl font-bold text-gray-800 dark:text-white mb-2">
                 Session expirée
