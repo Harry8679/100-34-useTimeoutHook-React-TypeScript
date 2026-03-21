@@ -75,7 +75,7 @@ export const SessionTimeoutDemo = () => {
 
             <button
               onClick={handleLogin}
-              className="w-full px-6 py-4 bg-gradient-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white rounded-lg font-bold text-lg transition-all shadow-lg"
+              className="w-full px-6 py-4 bg-linear-to-r from-blue-500 to-purple-600 hover:from-blue-600 hover:to-purple-700 text-white rounded-lg font-bold text-lg transition-all shadow-lg"
             >
               🔐 Se connecter
             </button>
