@@ -85,8 +85,8 @@ export const SessionTimeoutDemo = () => {
             {/* Active Session */}
             <div className={`p-8 rounded-xl text-center ${
               showWarning
-                ? 'bg-gradient-to-br from-red-100 to-orange-100 dark:from-red-900/20 dark:to-orange-900/20'
-                : 'bg-gradient-to-br from-green-100 to-blue-100 dark:from-green-900/20 dark:to-blue-900/20'
+                ? 'bg-linear-to-br from-red-100 to-orange-100 dark:from-red-900/20 dark:to-orange-900/20'
+                : 'bg-linear-to-br from-green-100 to-blue-100 dark:from-green-900/20 dark:to-blue-900/20'
             }`}>
               <div className="text-6xl mb-4">
                 {showWarning ? '⚠️' : '✅'}
