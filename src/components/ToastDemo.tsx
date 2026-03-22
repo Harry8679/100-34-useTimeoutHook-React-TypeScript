@@ -94,7 +94,7 @@ const ToastItem = ({ toast, onRemove }: { toast: Toast; onRemove: () => void }) 
   };
 
   return (
-    <div className={`p-4 bg-gradient-to-r ${colors[toast.type]} text-white rounded-lg shadow-lg animate-scale-in flex items-center justify-between`}>
+    <div className={`p-4 bg-linear-to-r ${colors[toast.type]} text-white rounded-lg shadow-lg animate-scale-in flex items-center justify-between`}>
       <span className="font-semibold">{toast.message}</span>
       <button
         onClick={onRemove}
