@@ -55,7 +55,7 @@ export const ToastDemo = () => {
         </div>
 
         {/* Toast Container */}
-        <div className="min-h-[200px] p-4 bg-gray-50 dark:bg-gray-700/50 rounded-lg">
+        <div className="min-h-50 p-4 bg-gray-50 dark:bg-gray-700/50 rounded-lg">
           {toasts.length > 0 ? (
             <div className="space-y-2">
               {toasts.map((toast) => (
